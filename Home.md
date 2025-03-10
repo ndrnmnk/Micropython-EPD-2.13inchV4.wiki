@@ -1,8 +1,6 @@
-### Welcome to the Micropython-EPD-2.13inchV4 wiki!
+Welcome to the wiki! This driver is a replica of [original one](https://github.com/waveshareteam/e-Paper/blob/master/Arduino/epd2in13_V4/epd2in13_V4.cpp) by Waveshare, so a lot of commands are identical.
 
-This driver is a replica of [original one](https://github.com/waveshareteam/e-Paper/blob/master/Arduino/epd2in13_V4/epd2in13_V4.cpp) by Waveshare, so a lot of commands are identical.
-
-# How to begin
+# How to init
 
 For that, you'll need to import `machine`, import this driver, initialize SPI and display class.
 
@@ -21,9 +19,9 @@ epd.init()
 
 # Working with framebuffer
 
-### NOTE: This saves the shapes in memory of controller. Making them show up on the screen will be covered later.
+**NOTE: This saves the shapes in memory of controller. Making them show up on the screen will be covered later.**
 
-### Since the display only supports 2 colors, they are defined as 0x00 for black and 0xff for white
+**Since the display only supports 2 colors, they are defined as 0x00 for black and 0xff for white**
 
 
 To access framebuffer, use `epd.fbuf`. This is a separate class that handles drawing lines, polygons, text and individual pixels.

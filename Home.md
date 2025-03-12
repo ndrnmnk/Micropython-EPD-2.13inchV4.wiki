@@ -72,6 +72,7 @@ epd.init_part()
 epd.ClearPart()       # sometimes leaves ghost pixels (remove this line if using with other display methods)
 epd.displayPartial()  # also does not fill pixels completely black/white
 ```
+You may say that this is not a real partial update, because it updates the whole screen. You're partially right, but this still does display only new changes as smooth and fast as possible. For more info ask ChatGPT.
 
 ### Regular method
 
